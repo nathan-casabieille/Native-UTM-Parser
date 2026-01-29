@@ -40,10 +40,10 @@ make
 
 ```bash
 # Auto-detect zone
-./utm_parser data/region.shp map.svg
+./utm_parser region.shp map.svg
 
 # Force a specific zone (e.g., Zone 32 for Europe)
-./utm_parser data/region.shp map.svg 32
+./utm_parser region.shp map.svg 32
 
 ```
 
